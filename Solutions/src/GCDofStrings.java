@@ -27,5 +27,17 @@ public class GCDofStrings {
         String str2 = "ABAB";
 
         System.out.println(gcdOfStrings(str1, str2));
+
+        str1 = "LEET";
+        str2 = "CODE";
+        System.out.println(gcdOfStrings(str1, str2));
+
+        str1 = "ABCABC";
+        str2 = "ABC";
+        System.out.println(gcdOfStrings(str1, str2));
+
+        str1 = "AAAAAB";
+        str2 = "AAA";
+        System.out.println(gcdOfStrings(str1, str2));
     }
 }
