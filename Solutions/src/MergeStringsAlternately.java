@@ -1,14 +1,23 @@
-import java.util.*;
+static String mergeStringsAlternately(String str1, String str2) {
+    StringBuilder Result = new StringBuilder();
 
-public class MergeStringsAlternately {
-    static String mergeStringsAlternately(String str1, String str2) {
-        StringBuilder Result = New StringBuilder();        
+    int maxLength = Math.max(str1.length(), str2.length());
+
+    for (int i = 0; i < maxLength; i++) {
+        if (i < str1.length()) {
+            Result.append(str1.charAt(i));
+        }
+        if (i < str2.length()) {
+            Result.append(str2.charAt(i));
+        }
     }
 
-    static void main() {
-        String str1 = "abc";
-        String str2 = "pqrwxy";
+    return Result.toString();
+}
 
-        System.out.println(mergeStringsAlternately(str1, str2));
-    }
+void main() {
+    String str1 = "abc";
+    String str2 = "pqrwxy";
+
+    IO.println(mergeStringsAlternately(str1, str2));
 }
