@@ -1,27 +1,27 @@
 import java.util.*;
 
 public class GCDofStrings {
-    public static String gcdOfStrings(String str1, String str2) {
-
-        if (!(str1 + str2).equals(str2 + str1)) {
+    public String gcdOfStrings(String str1, String str2) {
+        if(!(str1 + str2).equals(str2 + str1)) {
             return "";
         }
 
-        int gcdLength = gcd(str1.length(), str2.length());
+        int lenGCD = gcd(str1.length(), str2.length());
 
-        return str1.substring(0, gcdLength);
+        return str1.substring(0, lenGCD);
     }
 
-    private static int gcd(int a, int b) {
-        while (b != 0) {
-            int temp = b;
-            b = a % b;
-            a = temp;
+    private int gcd(int len1, int len2){
+        while (len2 != 0){
+            int temp = len1 % len2;
+            len1 = len2;
+            len2 = temp;
         }
-        return a;
+
+        return len1;
     }
 
-    static void main() {
+    void main() {
         String str1 = "ABABAB";
         String str2 = "ABAB";
 
@@ -35,7 +35,7 @@ public class GCDofStrings {
         str2 = "ABC";
         System.out.println(gcdOfStrings(str1, str2));
 
-        str1 = "AAAAAB";
+        str1 = "AAAAA";
         str2 = "AAA";
         System.out.println(gcdOfStrings(str1, str2));
     }
