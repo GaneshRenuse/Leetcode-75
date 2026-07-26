@@ -3,7 +3,6 @@ import java.util.*;
 public class Leetcode605 {
     public boolean CanPlaceFlowers(int[] flowerbed, int n) {
         for (int i = 0; i < flowerbed.length; i++) {
-
             if (n == 0) {
                 return true;
             }
