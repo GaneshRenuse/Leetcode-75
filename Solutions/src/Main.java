@@ -1,9 +1,8 @@
 import java.util.*;
 
 void main() {
-    int temp = 8 % 4;
-
-    String str1 = "ABABABAB";
-    String str2 = "ABAB";
-    System.out.println(str1.substring(0, 4));
+    String s = "the sky is blue";
+    String Ans;
+    System.out.println(s);
+    System.out.println(ans);
 }
