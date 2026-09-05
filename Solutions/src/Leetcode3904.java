@@ -1,6 +1,6 @@
 // create new files
 
-class Solution {
+class Leetcode3904 {
     public int firstStableIndex(int[] nums, int k) {
         int n = nums.length;
 

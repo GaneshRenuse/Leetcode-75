@@ -1,6 +1,6 @@
 // create new files
 
-class Solution {
+class Leetcode3876 {
     public boolean uniformArray(int[] nums1) {
         int min = Integer.MAX_VALUE;
 
