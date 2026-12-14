@@ -1,6 +1,6 @@
 public class Leetcode3946 {
     public static int maximumSaleItems(int[][] items, int budget) {
-        
+
         return 1;
     }
 
